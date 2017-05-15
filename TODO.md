@@ -7,9 +7,9 @@ Features:
   - ~~Get a visually appealing human being to record demo videos~~
   - ~~Terms of Service / Privacy Policy~~
       - ~~Address license somewhere. Creative commons?~~
-  - User deletes a vlogotron
-  - A user shares a vlogotron
-  - A user adjusts permissions
+  - ~~User deletes a vlogotron~~
+  - ~~A user shares a vlogotron~~
+  - ~~A user adjusts permissions~~
   - ~~Normalize audio~~
     - ~~Volume knob?~~
     - ~~https://www.researchgate.net/post/What_is_the_correct_way_of_normalizing_an_audio_signal~~
