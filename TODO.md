@@ -14,7 +14,7 @@ Features:
     - Volume knob?
     - https://www.researchgate.net/post/What_is_the_correct_way_of_normalizing_an_audio_signal
     - DynamicsCompressorNode
-  - Cropping videos
+  - ~~Cropping videos~~
   - Mobile layout
   - Hitting "Cancel" should clear the workspace
   - Log IP requests
