@@ -23,9 +23,9 @@ Features:
   - MIDI upload
 
 BUGS:
-- [ ] Live sharp notes don't trigger any video
-- [ ] Pausing in the middle of a note doesn't stop video playback
-- [ ] Transcoder delay bug between record-video and edit-notes step.
-- [ ] Piano roll Playhead never stops for Turkey in the Straw
-- [ ] Duration in piano roll is broken for long songs
-- [ ] Saving should stop playback in note editor
+  - ~~Live sharp notes don't trigger any video~~
+  - ~~Pausing in the middle of a note doesn't stop video playback~~
+  - ~~Transcoder delay bug between record-video and edit-notes step.~~
+  - ~~Piano roll Playhead never stops for Turkey in the Straw~~
+  - ~~Duration in piano roll is broken for long songs~~
+  - ~~Saving should stop playback in note editor~~
